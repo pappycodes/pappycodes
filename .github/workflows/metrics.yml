@@ -20,7 +20,7 @@ jobs:
 
           token: ${{ secrets.METRICS_TOKEN }}
 
-          user: Rodgers-Abraham
+          user: pappycodes
 
           template: classic
 
